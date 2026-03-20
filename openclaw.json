@@ -52,6 +52,7 @@
       {
         "id": "project-manager",
         "name": "Project Manager (Old K)",
+        "skills": ["project-manager"],
         "subagents": {
           "allowAgents": [
             "analyst-agent",
@@ -62,17 +63,26 @@
       },
       {
         "id": "analyst-agent",
-        "name": "Analyst Agent"
+        "name": "Analyst Agent",
+        "skills": ["analyst-agent"]
       },
       {
         "id": "architect-agent",
-        "name": "Architect Agent"
+        "name": "Architect Agent",
+        "skills": ["architect-agent"]
       },
       {
         "id": "devops-agent",
-        "name": "DevOps Agent (Dev & QA)"
+        "name": "DevOps Agent (Dev & QA)",
+        "skills": ["devops-agent"]
       }
     ]
+  },
+  "skills": {
+    "load": {
+      "extraDirs": ["pathtovirtual-team"],
+      "watch": true
+    }
   },
   "tools": {
     "agentToAgent": {
@@ -104,7 +114,7 @@
     "feishu": {
       "enabled": true,
       "appId": "cli_a92815bf1f785cc9",
-      "appSecret": "Rb11iBVHUY0BkEa7qpXM0b5bPripZucS",
+      "appSecret": "XXXX",
       "domain": "feishu",
       "groupPolicy": "open"
     }
@@ -115,7 +125,7 @@
     "bind": "loopback",
     "auth": {
       "mode": "token",
-      "token": "bfabccb7ff3cf8ea899c7ee6690b988d0a9cbc4dc8ab0458"
+      "token": "XXX"
     },
     "tailscale": {
       "mode": "off",
